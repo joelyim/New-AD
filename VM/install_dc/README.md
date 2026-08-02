@@ -8,3 +8,6 @@
 ```shell 
 Install-WindowFeature AD-Domain-Services -IncludeManagementTools
 ```
+
+# Joining Workstation to Domain 
+1. Add Notes later 
